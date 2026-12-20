@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+airflow_home/
+mlflow.db
+mlruns/
+catboost_info/
+*.log

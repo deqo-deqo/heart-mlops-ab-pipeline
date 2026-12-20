@@ -1,0 +1,43 @@
+{
+  "max_psi": 1.0675,
+  "psi_threshold": 0.2,
+  "drifted_columns": [
+    "age",
+    "resting_bp_s",
+    "max_heart_rate",
+    "oldpeak"
+  ],
+  "drift_detected": true,
+  "per_feature": {
+    "age": {
+      "psi": 0.3052,
+      "ks_stat": 0.1647,
+      "ks_pvalue": 8e-06,
+      "drifted": true
+    },
+    "resting_bp_s": {
+      "psi": 0.2064,
+      "ks_stat": 0.2156,
+      "ks_pvalue": 0.0,
+      "drifted": true
+    },
+    "cholesterol": {
+      "psi": 0.0688,
+      "ks_stat": 0.0886,
+      "ks_pvalue": 0.053809,
+      "drifted": false
+    },
+    "max_heart_rate": {
+      "psi": 0.1303,
+      "ks_stat": 0.1121,
+      "ks_pvalue": 0.006224,
+      "drifted": true
+    },
+    "oldpeak": {
+      "psi": 1.0675,
+      "ks_stat": 0.3764,
+      "ks_pvalue": 0.0,
+      "drifted": true
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "total_requests": 600,
+  "traffic_split_observed": {
+    "A_pct": 58.3,
+    "B_pct": 41.7
+  },
+  "variant_A": {
+    "n_requests": 350,
+    "model_version": "1",
+    "accuracy": 0.7629,
+    "precision": 0.5515,
+    "recall": 0.91,
+    "f1": 0.6868,
+    "roc_auc": 0.8839,
+    "confusion_matrix": {
+      "tn": 176,
+      "fp": 74,
+      "fn": 9,
+      "tp": 91
+    },
+    "false_alarm_rate": 0.2114,
+    "missed_diagnosis_rate": 0.0257,
+    "clinical_cost_per_1000_usd": 117142.86
+  },
+  "variant_B": {
+    "n_requests": 250,
+    "model_version": "2",
+    "accuracy": 0.92,
+    "precision": 0.8387,
+    "recall": 0.8387,
+    "f1": 0.8387,
+    "roc_auc": 0.9674,
+    "confusion_matrix": {
+      "tn": 178,
+      "fp": 10,
+      "fn": 10,
+      "tp": 52
+    },
+    "false_alarm_rate": 0.04,
+    "missed_diagnosis_rate": 0.04,
+    "clinical_cost_per_1000_usd": 110000.0
+  },
+  "stat_tests": {
+    "welch_t_stat": 5.5081,
+    "welch_t_pvalue": 0.0,
+    "chi2_stat": 24.2323,
+    "chi2_pvalue": 1e-06,
+    "statistically_significant_p_lt_0_05": true
+  },
+  "business_impact": {
+    "cost_savings_per_1000_usd": 7142.86,
+    "f1_lift": 0.1519,
+    "accuracy_lift": 0.1571
+  },
+  "promote_to_production": true
+}

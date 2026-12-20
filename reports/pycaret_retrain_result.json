@@ -1,0 +1,8 @@
+{
+  "run_id": "dcf6e3687c1c426ba9842650c30dda6c",
+  "best_model_name": "RandomForestClassifier",
+  "cv_f1": 0.8103,
+  "cv_auc": 0.9629,
+  "cv_accuracy": 0.9123,
+  "saved_path": "/Users/dmitrii_khomenko/Desktop/heart-mlops-ab-pipeline/models/best_pycaret_model.pkl"
+}

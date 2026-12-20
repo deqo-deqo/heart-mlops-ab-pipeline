@@ -1,0 +1,9 @@
+,Model,Accuracy,AUC,Recall,Prec.,F1,Kappa,MCC,TT (Sec)
+rf,Random Forest Classifier,0.9123,0.9629,0.7451,0.906,0.8103,0.7544,0.7661,0.612
+et,Extra Trees Classifier,0.9121,0.971,0.7209,0.923,0.8058,0.7503,0.7624,0.08
+dt,Decision Tree Classifier,0.9065,0.8609,0.7686,0.8625,0.8056,0.7448,0.7524,0.02
+gbc,Gradient Boosting Classifier,0.8977,0.9502,0.7098,0.8727,0.7792,0.7136,0.7227,0.048
+ada,Ada Boost Classifier,0.8978,0.9124,0.7235,0.8553,0.7756,0.7113,0.7208,0.04
+nb,Naive Bayes,0.8509,0.8839,0.734,0.6966,0.7109,0.611,0.6145,0.024
+lr,Logistic Regression,0.8597,0.8927,0.6405,0.7706,0.6963,0.6065,0.6131,1.632
+knn,K Neighbors Classifier,0.7633,0.7083,0.3608,0.5214,0.4235,0.2853,0.2921,0.026
